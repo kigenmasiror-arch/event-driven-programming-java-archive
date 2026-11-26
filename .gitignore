@@ -1,0 +1,31 @@
+# Compiled
+*.class
+*.jar
+*.war
+*.ear
+
+# Build / output
+**/out/
+**/target/
+**/build/
+**/dist/
+**/bin/
+
+# JavaFX SDK (large; download separately)
+week06-javafx/javafx-sdk-*/
+
+# IDE / OS
+.idea/
+*.iml
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+nbproject/private/
+
+# Temp / logs
+*.log
+activity*-out.txt
+activity*-err.txt
+_*extract*/
+*_guide.txt
